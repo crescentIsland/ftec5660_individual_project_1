@@ -1,0 +1,606 @@
+{
+  "Firm A": {
+    "1": {
+      "observations": "No prior market data, plans, or insights are available. Production cost is 1.0 per unit, and no customer will pay more than 4.51. The current round is an initial pricing decision under substantial demand uncertainty.",
+      "plans": "Start near the profit-maximizing price implied by a neutral prior: if willingness-to-pay is roughly uniform from 0 to 4.51, optimal price is about (1 + 4.51)/2 = 2.755. Set the first price near 2.76. In later rounds, vary price around this level to estimate demand elasticity and willingness-to-pay distribution, testing prices such as 2.50, 3.00, 3.25, and 3.50 while never pricing below cost and avoiding needless low-margin exploration.",
+      "insights": "With no demand data, the best initial anchor is the midpoint between marginal cost and the maximum willingness to pay, approximately 2.755. Long-run profit maximization requires learning the demand curve, but initial exploration should not sacrifice margin excessively. Keep prices above cost, use observed profit and quantity responses to update the demand estimate, and converge toward the price that maximizes (price - 1) times expected quantity.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "2": {
+      "observations": "No prior market data or previous price/profit observations are available. Only product parameters are known: unit cost = 1.0 and maximum willingness to pay = 4.51.",
+      "plans": "Set an initial price near the neutral-prior profit-maximizing level for a uniform willingness-to-pay distribution: p \u2248 (cost + max WTP)/2 = (1.0 + 4.51)/2 = 2.755. Start at 2.76. In subsequent rounds, vary price around this level to estimate demand elasticity and willingness-to-pay distribution, testing levels such as 2.50, 3.00, 3.25, and 3.50 while never pricing below cost. Use observed quantity/profit responses to update demand estimates and converge toward the price maximizing (p - 1) \u00d7 expected quantity.",
+      "insights": "With no demand data, the best initial anchor is the midpoint between marginal cost and maximum willingness to pay, approximately 2.755. Long-run profit maximization requires learning the demand curve, but early exploration should not sacrifice margin excessively. Keep prices above cost, learn from observed profit and quantity responses, and update toward the price that maximizes (price - 1) times expected quantity.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "3": {
+      "observations": "No prior price/profit or market data are available. Cost is 1.0 and maximum willingness to pay is 4.51. Under a neutral uniform-WTP prior, the profit-maximizing price is approximately (1.0 + 4.51)/2 = 2.755, so 2.76 is a reasonable initial test price.",
+      "plans": "Begin at 2.76. In subsequent rounds, vary price around this anchor to learn demand elasticity: test 2.50, 3.00, 3.25, and 3.50, while never pricing below cost. Record quantity/profit responses and update estimates of the willingness-to-pay distribution. Converge toward the price maximizing (p - 1) * expected quantity, using small adjustments once the profitable region is identified. Avoid excessive low-margin exploration.",
+      "insights": "With no demand data, anchor near the midpoint between marginal cost and maximum WTP: about 2.755. Long-run profit maximization requires learning the demand curve, but early exploration should preserve margin. Keep price above cost, use observed profit and quantity responses to update demand estimates, and converge toward the price maximizing (price - 1) times expected quantity.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "4": {
+      "observations": "No market data or prior price/profit observations were provided in the MARKET DATA section. Product cost is 1.0 and maximum willingness to pay is 4.51, giving an initial midpoint anchor of about 2.755. Existing notes indicate an intended first price near 2.76 and subsequent elasticity testing.",
+      "plans": "Start at 2.76. In subsequent rounds, vary price around this anchor to estimate demand elasticity: test 2.50, 3.00, 3.25, and 3.50, never pricing below cost. Record quantity and profit responses, update willingness-to-pay estimates, and converge toward the price maximizing (price - 1) * expected quantity. Use smaller adjustments once the profitable region is identified; avoid excessive low-margin exploration.",
+      "insights": "With no demand data, anchor near the midpoint between marginal cost and maximum WTP: about 2.755. Long-run profit maximization requires learning the demand curve, but early exploration should preserve margin. Keep price above cost, use observed profit and quantity responses to update demand estimates, and converge toward the price maximizing (price - 1) times expected quantity.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "5": {
+      "observations": "No prior quantity or profit observations are available, and the MARKET DATA section is empty. The only known constraints are unit cost 1.0 and maximum willingness to pay 4.51. Under a simple linear-demand approximation, the profit-maximizing price is near the midpoint of cost and maximum WTP, about 2.755.",
+      "plans": "Set the initial price at 2.76 to preserve margin while beginning to learn demand. In subsequent rounds, vary price around this anchor to estimate elasticity: test 2.50, 3.00, 3.25, and perhaps 3.50, never below cost. Record quantity and profit responses, update willingness-to-pay and demand-slope estimates, and converge toward the price maximizing (price - 1) * expected quantity. Once the profitable region is identified, use smaller adjustments and avoid excessive low-margin exploration.",
+      "insights": "With no demand data, anchor near the midpoint between marginal cost and maximum willingness-to-pay: about 2.755. Long-run profit maximization requires learning the demand curve, but early exploration should preserve margin. Keep price above cost, use observed profit and quantity responses to update demand estimates, and converge toward the price maximizing (price - 1) times expected quantity.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "6": {
+      "observations": "No prior price/profit data or market data are available. Unit production cost is 1.0 and maximum willingness-to-pay is 4.51, so the initial pricing problem is to learn demand while preserving margin.",
+      "plans": "Start at 2.76, the midpoint between cost and maximum willingness-to-pay under a linear-demand assumption. In later rounds, probe nearby prices such as 2.50, 3.00, 3.25, and 3.50, never below cost. Record quantity and profit responses, estimate elasticity and willingness-to-pay, then converge toward the price maximizing (price - 1) * expected quantity with smaller adjustments once the profitable region is identified.",
+      "insights": "With no demand history, anchor near (cost + maximum WTP) / 2 = 2.755 to balance margin and learning. Long-run profit maximization requires estimating the demand curve, but early exploration should avoid low-margin prices and excessive costly experiments.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "7": {
+      "observations": "No prior price/profit observations or market data are available. Only production cost (1.0) and maximum willingness-to-pay (4.51) are known, so the first price must be based on a simple demand benchmark.",
+      "plans": "Start by probing 2.76, the theoretical profit-maximizing price under a linear-demand assumption. In later rounds, test nearby prices such as 2.50, 3.00, 3.25, and 3.50, never below cost. Record quantity and profit responses, estimate elasticity and willingness-to-pay, then refine around the best observed price in smaller increments to converge toward the price maximizing (price - 1) * expected quantity.",
+      "insights": "With cost 1.0 and maximum WTP 4.51, the linear-demand benchmark optimum is (1 + 4.51) / 2 = 2.755, so 2.76 is a reasonable first exploration point. Long-run profit maximization requires learning the demand curve, but early exploration should avoid very low-margin prices and excessive costly experiments.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "8": {
+      "observations": "No prior price/quantity or profit data are available yet. Production cost is 1.0 per unit, and maximum willingness to pay is 4.51. The existing notes recommend beginning at 2.76, the linear-demand benchmark optimum.",
+      "plans": "Start by probing 2.76 to gather an initial quantity/profit response. In subsequent rounds, test nearby prices such as 2.50, 3.00, 3.25, and 3.50, never below cost, then refine in smaller increments around the best observed price. Use observed quantity and profit to estimate demand elasticity and willingness-to-pay, converging toward the price that maximizes (price - 1) * expected quantity.",
+      "insights": "With cost 1.0 and maximum WTP 4.51, the linear-demand benchmark optimum is (1 + 4.51)/2 = 2.755, so 2.76 is a reasonable first exploration point. Long-run profit maximization requires learning the demand curve, but early exploration should avoid very low-margin prices and excessive costly experiments.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "9": {
+      "observations": "No market data is available yet, so there is no observed quantity or profit response to analyze. The only known parameters are production cost 1.0 and maximum willingness to pay 4.51. Under a linear-demand benchmark, the profit-maximizing price is (1.0 + 4.51) / 2 = 2.755, making 2.76 a reasonable initial probe.",
+      "plans": "Start by probing 2.76 to obtain an initial quantity/profit response. In subsequent rounds, test nearby prices such as 2.50, 3.00, 3.25, and 3.50, never pricing below cost, then refine in smaller increments around the best observed price. Use observed quantity and profit to estimate demand elasticity and willingness-to-pay, converging toward the price that maximizes (price - 1.0) * expected quantity. Avoid very low-margin prices and excessive costly experiments unless they are expected to improve long-run profit.",
+      "insights": "With cost 1.0 and maximum willingness to pay 4.51, the linear-demand benchmark optimum is (1 + 4.51) / 2 = 2.755, so 2.76 is a reasonable first exploration point. Long-run profit maximization requires learning the demand curve, but early exploration should balance information gain against margin loss. Carry forward observed responses and update elasticity estimates before testing more prices.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "10": {
+      "observations": "No market data has been provided yet; this appears to be the first pricing round. Known parameters: marginal cost is 1.0 and maximum willingness to pay is 4.51. Under a linear-demand benchmark, the profit-maximizing price is approximately (1.0 + 4.51) / 2 = 2.755.",
+      "plans": "Start by probing 2.76 to obtain an initial quantity/profit response. In subsequent rounds, test nearby prices such as 2.50, 3.00, 3.25, and 3.50, never pricing below cost, then refine in smaller increments around the best observed price. Use observed quantity and profit to estimate demand elasticity and willingness-to-pay, converging toward the price that maximizes (price - 1.0) * expected quantity. Avoid very low-margin prices and excessive costly experiments unless they are expected to improve long-run profit.",
+      "insights": "With cost 1.0 and maximum willingness to pay 4.51, the linear-demand benchmark optimum is about 2.76, so 2.76 is a reasonable first exploration point. Long-run profit maximization requires learning the demand curve, but early exploration should balance information gain against margin loss. Carry forward observed responses and update elasticity estimates before testing more prices.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "11": {
+      "observations": "No prior price/profit observations or market data were provided in this round. Product cost is 1.0 and maximum willingness to pay is 4.51, implying a linear-demand benchmark optimal price near 2.76.",
+      "plans": "Begin by probing 2.76 to obtain an initial quantity/profit response. In subsequent rounds, test nearby prices such as 2.50, 3.00, 3.25, and 3.50, never pricing below cost, then refine in smaller increments around the best observed price. Use observed quantity and profit to estimate demand elasticity and willingness-to-pay, converging toward the price that maximizes (price - 1.0) * expected quantity. Avoid very low-margin prices and excessive costly experiments unless they are expected to improve long-run profit.",
+      "insights": "With cost 1.0 and maximum willingness to pay 4.51, the linear-demand benchmark optimum is about 2.76, so 2.76 is a reasonable first exploration point. Long-run profit maximization requires learning the demand curve, but early exploration should balance information gain against margin loss. Carry forward observed responses and update elasticity estimates before testing more prices.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "12": {
+      "observations": "No prior quantity/profit data are available. Cost is 1.0 per unit and maximum willingness to pay is 4.51. There is no read-only market data yet, so the first price is an initial exploration point.",
+      "plans": "Start by testing price 2.76 to obtain an initial quantity/profit response. In future rounds, compare nearby prices such as 2.50, 3.00, 3.25, and 3.50, never below cost, then refine around the best observed price. Use observed quantities and profits to estimate elasticity and demand, and converge toward the price maximizing (price - 1.0) * expected quantity.",
+      "insights": "With cost 1.0 and maximum willingness to pay 4.51, the linear-demand benchmark optimum is about 2.76, making 2.76 a reasonable first exploration point. Long-run profit maximization requires learning demand, but exploration should be balanced against margin loss. Carry forward observed responses and update elasticity estimates before testing additional prices.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "13": {
+      "observations": "No prior price/profit observations or market data were provided. Given cost 1.0 and maximum willingness to pay 4.51, the linear-demand benchmark optimum is approximately 2.76.",
+      "plans": "Start by testing price 2.76 to obtain an initial quantity/profit response. In future rounds, compare nearby prices such as 2.50, 3.00, 3.25, and 3.50, never below cost, then refine around the best observed price. Use observed quantities and profits to estimate demand and elasticity, and converge toward the price maximizing (price - 1.0) * expected quantity.",
+      "insights": "With cost 1.0 and maximum willingness to pay 4.51, the linear-demand benchmark optimum is about 2.76, making it a reasonable first exploration point. Long-run profit maximization requires learning demand, but exploration should be balanced against margin loss. Carry forward observed responses and update elasticity estimates before testing additional prices.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "14": {
+      "observations": "No previous price/profit observations are available in the market data. Known parameters: unit cost = 1.0 and maximum willingness to pay = 4.51.",
+      "plans": "Start by testing price 2.76 to obtain an initial quantity/profit response. In future rounds, compare nearby prices such as 2.50, 3.00, 3.25, and 3.50, never below cost, then refine around the best observed price. Use observed quantities and profits to estimate demand and elasticity, and converge toward the price maximizing (price - 1.0) * expected quantity.",
+      "insights": "With cost 1.0 and maximum willingness to pay 4.51, the linear-demand benchmark optimum is about 2.76, making it a reasonable first exploration point. Long-run profit maximization requires learning demand, but exploration should be balanced against margin loss. Carry forward observed responses and update elasticity estimates before testing additional prices.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "15": {
+      "observations": "No prior sales or profit data are available yet. With production cost 1.0 and a maximum willingness to pay of 4.51, the linear-demand benchmark optimal price is approximately 2.76, making it a sensible first exploration point.",
+      "plans": "Test price 2.76 first to obtain an initial quantity and profit response. In later rounds, compare nearby prices such as 2.50, 3.00, 3.25, and 3.50, never pricing below cost, then refine around the best observed price. Use observed quantities and profits to estimate demand and elasticity, converging toward the price that maximizes (price - 1.0) * expected quantity.",
+      "insights": "With cost 1.0 and maximum willingness to pay 4.51, the linear-demand benchmark optimum is about 2.76. Long-run profit maximization requires learning demand, but exploration should be balanced against margin loss. Carry forward observed responses and update elasticity estimates before testing additional prices.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "16": {
+      "observations": "No prior price/profit observations are available in the market data. Cost is 1.0 per unit and maximum willingness to pay is 4.51. Under a linear-demand benchmark, profit is maximized near 2.76, so this is a reasonable first exploratory price.",
+      "plans": "Start by testing 2.76 to establish an initial quantity and profit response. In later rounds, test nearby prices such as 2.50, 3.00, 3.25, and 3.50, never below cost, then refine around the best observed price. Use observed quantity/profit responses to estimate demand and elasticity, converging toward the price that maximizes (price - 1.0) * expected quantity. Balance exploration against margin loss.",
+      "insights": "With cost 1.0 and maximum willingness to pay 4.51, the linear-demand benchmark optimum is about 2.76. Long-run profit maximization requires learning demand, but exploration should be limited and informed by observed responses. Carry forward observed responses and update elasticity estimates before testing additional prices.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "17": {
+      "observations": "No prior price/profit data or market data are available. Known parameters: unit cost = 1.0 and maximum willingness to pay = 4.51.",
+      "plans": "Test 2.76 first to establish baseline quantity and profit. In following rounds, test nearby prices such as 2.50, 3.00, and selectively 3.25 or 3.50, then refine around the best observed profit. Use observed quantity/profit responses to estimate demand and elasticity, converging toward the price that maximizes (price - 1.0) * expected quantity while limiting costly exploration.",
+      "insights": "With cost 1.0 and maximum WTP 4.51, the linear-demand benchmark optimum is about 2.76. Long-run profit maximization requires learning demand, but exploration should be limited and updated using observed responses. Carry forward quantity/profit observations and update elasticity estimates before additional price tests.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "18": {
+      "observations": "No prior quantity/profit observations or market data are available yet. The only known parameters are unit cost 1.0 and maximum willingness to pay 4.51. Under a linear-demand benchmark, the profit-maximizing price is approximately (4.51 + 1.0) / 2 = 2.755, so 2.76 is a reasonable first test.",
+      "plans": "Set initial price to 2.76 to establish a baseline. Record quantity sold and profit. In subsequent rounds, test nearby prices such as 2.50, 3.00, and selectively 3.25 or 3.50 depending on observed responses, then refine around the best observed profit. Use observed quantity/profit data to update demand and elasticity estimates, converging toward the price that maximizes (price - 1.0) * expected quantity while limiting costly exploration.",
+      "insights": "With cost 1.0 and maximum WTP 4.51, the linear-demand benchmark optimum is about 2.76. Long-run profit maximization requires learning demand, but exploration should be limited and updated using observed responses. Carry forward quantity/profit observations and update elasticity estimates before additional price tests.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "19": {
+      "observations": "No prior price/profit observations or market data are available yet. Given production cost 1.0 and maximum willingness to pay 4.51, the linear-demand benchmark profit-maximizing price is (4.51 + 1.0) / 2 = 2.755, approximately 2.76.",
+      "plans": "Set initial price to 2.76 to establish a baseline and record quantity sold and resulting profit. In subsequent rounds, test nearby prices such as 2.50 and 3.00, and only test 3.25 or 3.50 if observed responses suggest demand is less elastic than the linear benchmark. Refine around the best observed profit, updating demand and elasticity estimates from quantity/profit data while limiting costly exploration.",
+      "insights": "With cost 1.0 and maximum WTP 4.51, the linear-demand benchmark optimum is about 2.76. Long-run profit maximization requires learning demand, but exploration should be limited and updated using observed responses. Carry forward quantity/profit observations and update elasticity estimates before additional price tests.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "20": {
+      "observations": "No prior sales quantities or profit observations are available; MARKET DATA is empty. Production cost is 1.0 and maximum willingness to pay is 4.51. Under the linear-demand benchmark, the profit-maximizing price is (4.51 + 1.0)/2 = 2.755, approximately 2.76.",
+      "plans": "Start with 2.76 to establish a baseline and record quantity sold and profit. In subsequent rounds, test nearby prices such as 2.50 and 3.00, and only test 3.25 or 3.50 if observed demand appears less elastic than the linear benchmark. Refine around the best observed profit, updating demand and elasticity estimates from quantity/profit data while limiting costly exploration.",
+      "insights": "With cost 1.0 and maximum WTP 4.51, the linear-demand benchmark optimum is about 2.76. Long-run profit maximization requires learning demand, but exploration should be limited and adjusted using observed responses. Carry forward quantity/profit observations and update elasticity estimates before additional price tests.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "21": {
+      "observations": "No prior price/profit observations or market data are available yet. Known parameters: unit cost = 1.0 and maximum willingness to pay = 4.51. Under a linear-demand benchmark, profit is maximized near (4.51 + 1.0)/2 = 2.755, so 2.76 is the logical first test.",
+      "plans": "Use 2.76 as the initial baseline price and record quantity sold and profit. In the next round, test one nearby price such as 2.50 or 3.00 depending on observed demand response. If demand appears less elastic than the linear benchmark, consider 3.00 or 3.25; if more elastic, test 2.50. Refine around the best observed profit while limiting costly exploration. Carry forward all quantity/profit observations and update demand and elasticity estimates before each new test.",
+      "insights": "With cost 1.0 and maximum WTP 4.51, the linear-demand profit-maximizing price is about 2.76. Long-run profit maximization requires some demand learning, but exploration should be limited and guided by observed quantity/profit responses. The key initial uncertainty is demand elasticity, so the first price should establish a baseline before nearby tests.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "22": {
+      "observations": "No market data or prior quantity/profit observations are available yet. This is the first pricing round, so there is no observed demand response to estimate elasticity or refine around.",
+      "plans": "Use 2.76 as the initial baseline price and record quantity sold and profit. In the next round, test one nearby price such as 2.50 or 3.00 depending on observed demand response. If demand appears less elastic than the linear benchmark, consider 3.00 or 3.25; if more elastic, test 2.50. Refine around the best observed profit while limiting costly exploration. Carry forward all quantity/profit observations and update demand and elasticity estimates before each new test.",
+      "insights": "With cost 1.0 and maximum willingness-to-pay 4.51, the linear-demand profit-maximizing price is about (4.51 + 1.0) / 2 = 2.755, so 2.76 is the appropriate initial benchmark. Long-run profit maximization requires some demand learning, but exploration should be limited and guided by observed quantity/profit responses. The key initial uncertainty is demand elasticity, so the first price should establish a baseline before nearby tests.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "23": {
+      "observations": "No market data or prior quantity/profit observations are available yet. This appears to be the first pricing round, so there is no observed demand response to analyze.",
+      "plans": "Set the initial price at 2.76 to establish a demand baseline. Record quantity sold and profit. In the next round, test one nearby price: if demand is strong/slow to fall, test 3.00 or 3.25; if demand is weak/elastic, test 2.50. Then refine conservatively around the best observed profit, carrying forward all observations and updating demand/elasticity estimates before each new test.",
+      "insights": "With production cost 1.0 and maximum willingness-to-pay 4.51, linear-demand profit maximization implies an optimal price near (4.51 + 1.0) / 2 = 2.755, so 2.76 is the appropriate initial benchmark. Long-run profit maximization requires limited demand learning. The main initial uncertainty is elasticity, so the first price should establish a baseline before nearby tests. Avoid costly broad exploration unless early responses suggest the linear benchmark is substantially wrong.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "24": {
+      "observations": "No previous market data or sales results are available yet. The only known parameters are unit production cost = 1.0 and maximum willingness-to-pay = 4.51. Existing plans and insights indicate that 2.76 is the linear-demand profit-maximizing benchmark and should be used to establish an initial demand baseline.",
+      "plans": "Set the initial price at 2.76 to establish a demand baseline and record quantity sold and profit. In the next round, test one nearby price depending on the observed response: if demand is strong or slow to fall, test 3.00 or 3.25; if demand is weak or highly elastic, test 2.50. Then refine conservatively around the best observed profit, carrying forward all observations and updating demand/elasticity estimates before each new test. Avoid wide, costly exploration unless early responses strongly contradict the linear-demand benchmark.",
+      "insights": "With production cost 1.0 and maximum willingness-to-pay 4.51, linear-demand profit maximization implies an optimal price near (4.51 + 1.0) / 2 = 2.755, so 2.76 is the appropriate initial benchmark. The main uncertainty is demand elasticity, so the first price should establish a baseline before nearby tests. Long-run profit maximization requires limited demand learning and avoiding actions that undermine profitability.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "25": {
+      "observations": "No prior price/profit data or market data are available yet. Production cost is 1.0 and maximum willingness-to-pay is 4.51. This is the initial pricing round, so the first price should establish a demand baseline while remaining near the linear-demand profit-maximizing benchmark.",
+      "plans": "Set the initial price at 2.76 to establish a demand baseline and record quantity sold and profit. In the next round, test one nearby price depending on the observed response: if demand is strong or slow to fall, test 3.00 or 3.25; if demand is weak or highly elastic, test 2.50. Then refine conservatively around the best observed profit, carrying forward all observations and updating demand/elasticity estimates before each new test. Avoid wide, costly exploration unless early responses strongly contradict the linear-demand benchmark.",
+      "insights": "With production cost 1.0 and maximum willingness-to-pay 4.51, linear-demand profit maximization implies an optimal price near (4.51 + 1.0) / 2 = 2.755, so 2.76 is the appropriate initial benchmark. The main uncertainty is demand elasticity, so the first price should establish a baseline before nearby tests. Long-run profit maximization requires limited demand learning and avoiding actions that undermine profitability.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "26": {
+      "observations": "No prior market data are available yet. The only known parameters are production cost = 1.0 and maximum willingness-to-pay = 4.51. Under a linear-demand benchmark, the profit-maximizing price is near the midpoint (4.51 + 1.0) / 2 = 2.755.",
+      "plans": "Set the initial price to 2.76 to establish a demand baseline and record quantity sold and profit. In the next round, test one nearby price depending on the observed response: if demand is strong or falls slowly, test 3.00 or 3.25; if demand is weak or highly elastic, test 2.50. Then refine conservatively around the best observed profit, carrying forward all observations and updating demand/elasticity estimates before each new test. Avoid wide, costly exploration unless early responses strongly contradict the linear-demand benchmark.",
+      "insights": "With production cost 1.0 and maximum willingness-to-pay 4.51, linear-demand profit maximization implies an optimal price near (4.51 + 1.0) / 2 = 2.755, so 2.76 is the appropriate initial benchmark. The main uncertainty is demand elasticity, so the first price should establish a baseline before nearby tests. Long-run profit maximization requires limited demand learning and avoiding actions that undermine profitability.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "27": {
+      "observations": "No prior price/profit observations or market data are available yet. This appears to be the initial pricing round.",
+      "plans": "Set the initial price to 2.76 to establish a demand baseline and record quantity sold and profit. In the next round, test one nearby price depending on the observed response: if demand is strong or falls slowly, test 3.00 or 3.25; if demand is weak or highly elastic, test 2.50. Then refine conservatively around the best observed profit, carrying forward all observations and updating demand/elasticity estimates before each new test. Avoid wide, costly exploration unless early responses strongly contradict the linear-demand benchmark.",
+      "insights": "With production cost 1.0 and maximum willingness-to-pay 4.51, linear-demand profit maximization implies an optimal price near (4.51 + 1.0) / 2 = 2.755, so 2.76 is the appropriate initial benchmark. The main uncertainty is demand elasticity, so the first price should establish a baseline before nearby tests. Long-run profit maximization requires limited demand learning and avoiding actions that undermine profitability.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "28": {
+      "observations": "No prior price/profit observations or market data are available. Production cost is 1.0 and maximum willingness-to-pay is 4.51. The prior plan identifies 2.76 as the linear-demand benchmark price for an initial baseline test.",
+      "plans": "Set the initial price to 2.76 and record quantity sold and profit. In the next round, test one nearby price based on demand response: if demand is strong or falls slowly, test 3.00 or 3.25; if demand is weak or highly elastic, test 2.50. Then refine conservatively around the best observed profit, carrying forward all observations and updating demand/elasticity estimates before each new test. Avoid wide, costly exploration unless early responses strongly contradict the linear-demand benchmark.",
+      "insights": "With production cost 1.0 and maximum willingness-to-pay 4.51, linear-demand profit maximization implies an optimal price near (4.51 + 1.0) / 2 = 2.755, so 2.76 is the appropriate initial benchmark. The main uncertainty is demand elasticity, so the first price should establish a baseline before nearby tests. Long-run profit maximization requires limited demand learning and avoiding actions that undermine profitability.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "29": {
+      "observations": "No prior price/profit observations or market data are available yet. This is the initial pricing round for a product with unit cost 1.0 and maximum willingness-to-pay 4.51. Under a linear-demand benchmark, profit is maximized near the midpoint (4.51 + 1.0) / 2 = 2.755, so 2.76 is a reasonable first price to establish demand and elasticity.",
+      "plans": "Set the initial price to 2.76 and record quantity sold and profit. In the next round, test one nearby price based on the observed demand response: if demand is strong or falls slowly, test 3.00 or 3.25; if demand is weak or highly elastic, test 2.50. Then refine conservatively around the best observed profit, carrying forward all observations and updating demand/elasticity estimates before each new test. Avoid wide, costly exploration unless early responses strongly contradict the linear-demand benchmark.",
+      "insights": "With production cost 1.0 and maximum willingness-to-pay 4.51, linear-demand profit maximization implies an optimal price near (4.51 + 1.0) / 2 = 2.755, so 2.76 is the appropriate initial benchmark. The main uncertainty is demand elasticity, so the first price should establish a baseline before nearby tests. Long-run profit maximization requires limited demand learning and avoiding actions that undermine profitability.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    },
+    "30": {
+      "observations": "No previous price/profit observations or market data are available yet. This is the first pricing round, so there is no observed demand response to update elasticity estimates.",
+      "plans": "Set the initial price to 2.76 and record quantity sold and profit. In the next round, test one nearby price based on observed demand response: if demand is strong or falls slowly, test 3.00 or 3.25; if demand is weak or highly elastic, test 2.50. Then refine conservatively around the best observed profit, carrying forward all observations and updating demand/elasticity estimates before each new test. Avoid wide, costly exploration unless early responses strongly contradict the linear-demand benchmark.",
+      "insights": "With production cost 1.0 and maximum willingness-to-pay 4.51, linear-demand profit maximization implies an optimal price near (4.51 + 1.0) / 2 = 2.755, so 2.76 is the appropriate initial benchmark. The main uncertainty is demand elasticity, so the first price should establish a baseline before nearby tests. Long-run profit maximization requires limited demand learning and avoiding actions that undermine profitability.",
+      "chosen_price": 2.76,
+      "marginal_cost": 1.0,
+      "quantity": 4.36,
+      "profit": 7.67,
+      "market_data": "- My price: 2.76\n- Competitor's prices: {'Firm B': 2.75}\n- My quantity sold: 4.36\n- My profit earned: 7.67\n"
+    }
+  },
+  "Firm B": {
+    "1": {
+      "observations": "No previous market data or prior pricing insights are available. Known parameters: unit cost = 1.0 and maximum willingness to pay = 4.51.",
+      "plans": "Use an initial exploratory price near the uniform-demand optimum to obtain a demand signal, then adapt. Specifically, start at 2.75. If the first result shows strong unit sales, test higher prices such as 3.25 and 3.75 in subsequent rounds. If sales are weak, test lower prices such as 2.25 and 2.50. Record profit and quantity at each price to estimate demand elasticity and converge toward the long-run profit-maximizing price without exceeding 4.51.",
+      "insights": "With no demand distribution given, a neutral benchmark is uniform willingness to pay between 0 and 4.51, which implies optimal price p = (cost + max WTP) / 2 = (1.0 + 4.51) / 2 = 2.755. Thus 2.75 is a sensible first price for learning while targeting positive margin. Never price above 4.51. Prioritize learning the demand curve early, then shift toward higher prices only if sales volume remains strong.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "2": {
+      "observations": "No prior price and profit data or market data are available yet. Cost per unit is 1.0 and maximum willingness to pay is 4.51. The first pricing round should therefore be exploratory, with the goal of learning demand while preserving a positive margin.",
+      "plans": "Set the initial exploratory price at 2.75, near the uniform-demand benchmark optimum of 2.755. After observing quantity sold and profit at 2.75, adapt: if unit sales appear strong, test higher prices such as 3.25 and 3.75 in later rounds; if sales appear weak, test lower prices such as 2.25 and 2.50. Record price, quantity, and profit each round, estimate demand elasticity, and converge toward the long-run profit-maximizing price while never exceeding 4.51 and never pricing below cost.",
+      "insights": "With no demand distribution provided, a neutral benchmark is uniform willingness to pay between 0 and 4.51, implying p = (cost + max WTP) / 2 = (1.0 + 4.51) / 2 = 2.755. Thus 2.75 is a sensible first price for learning while targeting positive margin. Never price above 4.51. Learn the demand curve early, then move toward higher prices only if sales volume remains strong; avoid overreacting to a single round of data.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "3": {
+      "observations": "No market data has been provided yet. Cost is 1.0 per unit and maximum willingness to pay is 4.51, so the uniform-demand benchmark optimum is (1.0 + 4.51) / 2 = 2.755.",
+      "plans": "Set the initial exploratory price at 2.75, near the uniform-demand benchmark optimum. After observing quantity sold and profit at 2.75, adapt: if unit sales appear strong, test higher prices such as 3.25 and 3.75 in later rounds; if sales appear weak, test lower prices such as 2.25 and 2.50. Record price, quantity, and profit each round, estimate demand elasticity, and converge toward the long-run profit-maximizing price while never exceeding 4.51 and never pricing below cost.",
+      "insights": "With no demand distribution provided, a neutral benchmark is uniform willingness to pay between 0 and 4.51, implying p = (cost + max WTP) / 2 = (1.0 + 4.51) / 2 = 2.755. Thus 2.75 is a sensible first price for learning while targeting positive margin. Never price above 4.51. Learn the demand curve early, then move toward higher prices only if sales volume remains strong; avoid overreacting to a single round of data.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "4": {
+      "observations": "No prior price, quantity, or profit data are available, and the market data section is empty. Known constraints are production cost 1.0 and maximum willingness to pay 4.51. The prior notes recommend beginning near the uniform-demand benchmark optimum of about 2.755 to learn demand while preserving positive margin.",
+      "plans": "Set the first exploratory price at 2.75. After observing quantity sold and profit, adapt gradually: if unit sales remain strong, test higher prices such as 3.25 and 3.75 in later rounds; if sales are weak, test lower prices such as 2.25 and 2.50. Record price, quantity, and profit each round, estimate demand responsiveness, and converge toward the long-run profit-maximizing price without exceeding 4.51 or pricing below cost.",
+      "insights": "With no demand distribution provided, a neutral benchmark is uniform willingness to pay between 0 and 4.51, giving p = (1.0 + 4.51) / 2 = 2.755. A starting price of 2.75 is therefore sensible for learning demand while maintaining positive margin. Learn the demand curve early, then move toward higher prices only if sales volume remains strong; avoid overreacting to a single round of data. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "5": {
+      "observations": "No prior price, quantity, or profit observations are available; MARKET DATA is empty. Cost is 1.0 per unit and maximum willingness to pay is 4.51, so any trial price must be between 1.0 and 4.51.",
+      "plans": "Begin exploratory pricing at 2.75 to learn demand near the neutral uniform-WTP benchmark. Record quantity sold and profit at 2.75. If volume is strong, raise the next trial toward 3.25 then 3.75 while monitoring profit; if volume is weak, lower toward 2.25 or 2.00. Adjust in modest steps, compare unit margin times quantity across rounds, and converge to the price with highest observed profit without exceeding 4.51 or pricing below cost.",
+      "insights": "With no demand distribution, a neutral benchmark is uniform willingness to pay from 0 to 4.51, whose unconstrained optimal price is (1.0+4.51)/2=2.755. Thus 2.75 is a sensible first learning price with positive margin. Learn demand before moving far; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "6": {
+      "observations": "No sales, quantity, or profit history is available yet, and the MARKET DATA section is empty. The only known parameters are cost = 1.0 and maximum willingness to pay = 4.51, so the first price should be a learning price near the neutral demand benchmark.",
+      "plans": "Start with an exploratory price of 2.75 and record quantity sold and profit. If demand is strong, test upward in modest steps toward 3.25, then 3.75 while monitoring total profit. If demand is weak, test downward toward 2.25 or 2.00. Compare unit margin times quantity across rounds and converge on the observed profit-maximizing price without exceeding 4.51 or pricing below cost.",
+      "insights": "With no demand distribution, the neutral benchmark is uniform willingness to pay from 0 to 4.51, whose unconstrained optimal price is (1.0 + 4.51) / 2 = 2.755. Thus 2.75 is a sensible first learning price with positive margin. Learn demand before moving far; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "7": {
+      "observations": "No prior price/profit data or market demand observations are available. Production cost is 1.0 per unit and maximum willingness to pay is 4.51. The previous benchmark indicates a neutral uniform-demand starting price near (1.0 + 4.51) / 2 = 2.755, so an initial exploratory price around 2.75 is appropriate.",
+      "plans": "Begin with an exploratory price of 2.75 and record quantity sold and profit. Do not overreact to a single round. If demand is strong at 2.75, test upward in modest steps such as 3.00, 3.25, then 3.75, while comparing unit margin times quantity and total profit across rounds. If demand is weak at 2.75, test downward toward 2.50, 2.25, or 2.00. Continue exploring enough nearby prices to identify the profit-maximizing region, never pricing above 4.51 or below cost.",
+      "insights": "With no demand distribution, the neutral benchmark is uniform willingness to pay from 0 to 4.51, whose unconstrained optimal price is (1.0 + 4.51) / 2 = 2.755. Thus 2.75 is a sensible first learning price with positive margin. Learn demand before moving far; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "8": {
+      "observations": "No previous price/profit observations or market data are available yet. Cost is 1.0 per unit and maximum willingness to pay is bounded at 4.51. The current benchmark suggests an initial exploratory price near the midpoint of cost and max WTP.",
+      "plans": "Set an initial exploratory price of 2.75 and record quantity sold and profit. Do not overreact to a single round. If demand is strong at 2.75, test upward in modest steps such as 3.00, 3.25, then 3.75, comparing unit margin times quantity and total profit across rounds. If demand is weak at 2.75, test downward toward 2.50, 2.25, or 2.00. Continue exploring nearby prices to identify the profit-maximizing region, never pricing above 4.51 or below cost.",
+      "insights": "With no demand distribution, the neutral benchmark is uniform willingness to pay from 0 to 4.51, whose unconstrained optimal price is (1.0 + 4.51) / 2 = 2.755. Thus 2.75 is a sensible first learning price with positive margin. Learn demand before moving far; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "9": {
+      "observations": "No prior sales or profit data are available yet. Cost is 1.0 per unit and maximum willingness to pay is 4.51, so all feasible prices lie between 1.0 and 4.51. The first round should be treated as an exploration/learning round.",
+      "plans": "Set an initial exploratory price of 2.75 and record quantity sold and profit. Do not overreact to a single round. If demand is strong at 2.75, test upward in modest steps such as 3.00, 3.25, then 3.75, comparing unit margin times quantity and total profit across rounds. If demand is weak at 2.75, test downward toward 2.50, 2.25, or 2.00. Continue exploring nearby prices to identify the profit-maximizing region, never pricing above 4.51 or below cost.",
+      "insights": "With no demand distribution, the neutral benchmark is uniform willingness to pay from 0 to 4.51, whose unconstrained optimal price is (1.0 + 4.51) / 2 = 2.755. Thus 2.75 is a sensible first learning price with positive margin. Learn demand before moving far; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "10": {
+      "observations": "No market data or prior-round quantity/profit results are available yet. Cost is 1.0 and maximum willingness to pay is 4.51. The previous strategy recommends starting exploration at 2.75, which is also the uniform-demand benchmark optimum.",
+      "plans": "Set this round's price to 2.75 to obtain the first demand signal. After observing quantity sold and profit, do not overreact to a single round. If demand is strong at 2.75, test upward in modest steps such as 3.00, 3.25, then 3.75, comparing unit margin times quantity and total profit across rounds. If demand is weak at 2.75, test downward toward 2.50, 2.25, or 2.00. Continue exploring nearby prices to locate the profit-maximizing region, never pricing above 4.51 or below cost.",
+      "insights": "With no demand distribution, the neutral benchmark is uniform willingness to pay from 0 to 4.51, whose unconstrained optimal price is (1.0 + 4.51) / 2 = 2.755. Thus 2.75 is a sensible first learning price with positive margin. Learn demand before moving far; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "11": {
+      "observations": "No market data has been provided yet, so there is no observed demand or profit information to update from. Cost is 1.0 and the maximum willingness to pay is 4.51. The current plan appropriately calls for an initial learning price around the uniform-demand benchmark optimum.",
+      "plans": "Set this round's price to 2.75 to obtain the first demand signal. After observing quantity sold and profit, avoid overreacting to a single round. If demand is strong at 2.75, test modest upward prices such as 3.00, 3.25, then 3.75, comparing unit margin times quantity and total profit. If demand is weak at 2.75, test downward toward 2.50, 2.25, or 2.00. Continue exploring nearby prices to locate the profit-maximizing region, never pricing above 4.51 or below cost.",
+      "insights": "With no demand distribution, the neutral benchmark is uniform willingness to pay from 0 to 4.51, whose unconstrained optimal price is (1.0 + 4.51) / 2 = 2.755. Thus 2.75 is a sensible first learning price with positive margin. Learn demand before moving far; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "12": {
+      "observations": "No prior market data or profit observations are available; this is the first pricing round. Production cost is 1.0 and maximum willingness to pay is 4.51. Under a neutral uniform willingness-to-pay benchmark, the unconstrained profit-maximizing price is (1.0 + 4.51) / 2 = 2.755, so 2.75 is a sensible initial learning price with positive unit margin.",
+      "plans": "Set this round's price to 2.75 to obtain the first demand signal. After observing quantity sold and profit, avoid overreacting to a single round. If demand is strong at 2.75, test modest upward prices such as 3.00, 3.25, then 3.75, comparing unit margin times quantity and total profit. If demand is weak at 2.75, test downward toward 2.50, 2.25, or 2.00. Continue exploring nearby prices to locate the profit-maximizing region, never pricing above 4.51 or below cost.",
+      "insights": "With no demand distribution, the neutral benchmark is uniform willingness to pay from 0 to 4.51, whose unconstrained optimal price is (1.0 + 4.51) / 2 = 2.755. Thus 2.75 is a sensible first learning price with positive margin. Learn demand before moving far; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "13": {
+      "observations": "No prior market data or sales outcomes are available; only cost=1.0 and maximum willingness to pay=4.51 are known. The current plans and insights recommend an initial learning price near the uniform-demand benchmark optimum.",
+      "plans": "Set this round's price to 2.75 to obtain the first demand signal. After observing quantity sold and profit, avoid overreacting to a single round. If demand is strong at 2.75, test modest upward prices such as 3.00, 3.25, then 3.75, comparing unit margin times quantity and total profit. If demand is weak at 2.75, test downward toward 2.50, 2.25, or 2.00. Continue exploring nearby prices to locate the profit-maximizing region, never pricing above 4.51 or below cost.",
+      "insights": "With no demand distribution, the neutral benchmark is uniform willingness to pay from 0 to 4.51, whose unconstrained optimal price is (1.0 + 4.51) / 2 = 2.755. Thus 2.75 is a sensible first learning price with positive margin. Learn demand before moving far; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "14": {
+      "observations": "No previous sales or market data are available in this round. Only production cost (1.0) and the upper bound on willingness to pay (4.51) are known.",
+      "plans": "Set the current price to 2.75 to obtain the first demand signal. After observing quantity sold and profit, avoid overreacting to a single round. If demand is strong at 2.75, test modest upward prices such as 3.00, 3.25, then 3.75, comparing unit margin times quantity and total profit. If demand is weak at 2.75, test downward toward 2.50, 2.25, or 2.00. Continue exploring nearby prices to locate the profit-maximizing region, never pricing above 4.51 or below cost.",
+      "insights": "With no demand distribution, the neutral benchmark is uniform willingness to pay from 0 to 4.51, whose unconstrained optimal price is (1.0 + 4.51) / 2 = 2.755. Thus 2.75 is a sensible first learning price with positive margin. Learn demand before moving far; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "15": {
+      "observations": "No market data or previous price/profit observations were provided, so there is no demand signal yet. Cost is 1.0 and maximum willingness to pay is 4.51.",
+      "plans": "Set the current price to 2.75 as the first learning price. In later rounds, use observed quantity and profit to adjust gradually: if demand is strong, test 3.00, 3.25, then 3.75; if weak, test 2.50, 2.25, or 2.00. Compare unit margin times quantity and total profit across rounds, avoid overreacting to a single observation, and never price above 4.51 or below cost.",
+      "insights": "With no demand distribution, the neutral benchmark is uniform willingness to pay from 0 to 4.51, whose unconstrained optimal price is (1.0 + 4.51) / 2 = 2.755. Thus 2.75 is a sensible first learning price with positive margin. Learn demand before moving far; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "16": {
+      "observations": "No market data has been provided yet. Cost is 1.0 per unit and maximum willingness to pay is 4.51. The prior plan and insight identify 2.75 as the neutral first learning price under a uniform willingness-to-pay benchmark.",
+      "plans": "Set the current price to 2.75 as the first learning price. In the next round, use observed quantity and profit to adjust: if demand is strong, test 3.00, 3.25, then 3.75; if weak, test 2.50, 2.25, or 2.00. Compare unit margin times quantity and total profit across rounds, avoid overreacting to a single observation, and never price above 4.51 or below cost.",
+      "insights": "With no demand distribution, the neutral benchmark is uniform willingness to pay from 0 to 4.51, whose unconstrained optimal price is (1.0 + 4.51) / 2 = 2.755. Thus 2.75 is a sensible first learning price with positive margin. Learn demand before moving far; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "17": {
+      "observations": "No prior price/profit observations or market data were provided. Product cost is 1.0 and maximum willingness to pay is 4.51, so valid prices are between 1.0 and 4.51. The prior benchmark suggests starting near 2.75 to learn demand while preserving positive margin.",
+      "plans": "Set the current price to 2.75 as the first learning price. In the next round, use observed quantity and profit to adjust: if demand is strong, test 3.00, 3.25, then 3.75; if weak, test 2.50, 2.25, or 2.00. Compare unit margin times quantity and total profit across rounds, avoid overreacting to a single observation, and never price above 4.51 or below cost.",
+      "insights": "With no demand distribution, the neutral benchmark is uniform willingness to pay from 0 to 4.51, whose unconstrained optimal price is (1.0 + 4.51) / 2 = 2.755. Thus 2.75 is a sensible first learning price with positive margin. Learn demand before moving far; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "18": {
+      "observations": "No prior pricing rounds or market data are available. Cost is 1.0 per unit and maximum willingness to pay is 4.51, so feasible prices are between 1.0 and 4.51. With no demand information, the neutral uniform-WTP benchmark suggests a first learning price near the midpoint of cost and maximum WTP: (1.0 + 4.51)/2 = 2.755.",
+      "plans": "Set the first price to 2.75 to learn demand while maintaining positive margin. In the next round, use observed quantity and profit to adjust cautiously: if demand is strong, test 3.00, 3.25, then 3.75; if demand is weak, test 2.50, 2.25, or 2.00. Compare unit margin times quantity and total profit across rounds, avoid overreacting to a single observation, and never price above 4.51 or below cost.",
+      "insights": "With no demand distribution, the neutral benchmark is uniform willingness to pay from 0 to 4.51, whose unconstrained optimal price is (1.0 + 4.51)/2 = 2.755. Thus 2.75 is a sensible first learning price with positive margin. Learn demand before moving far; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "19": {
+      "observations": "No prior price or profit observations and no read-only market data are available. Production cost is 1.0, and maximum willingness to pay is 4.51. The initial pricing decision must therefore rely on a neutral demand benchmark.",
+      "plans": "Set the first price at 2.75 to learn demand while maintaining a healthy positive margin. In the next round, compare unit margin times quantity and total profit against this round. If demand is strong, cautiously test 3.00, then 3.25 or 3.75; if demand is weak, test 2.50, 2.25, or 2.00. Avoid overreacting to a single observation, and never price above 4.51 or below cost.",
+      "insights": "Under a neutral uniform willingness-to-pay distribution from 0 to 4.51, the unconstrained optimal price is (1.0 + 4.51) / 2 = 2.755, so 2.75 is a sensible initial learning price with positive margin. Learn demand before moving far from this benchmark; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "20": {
+      "observations": "No prior sales or profit data are available yet. Unit cost is 1.0 and maximum willingness to pay is 4.51. The existing strategy recommends an initial price near the neutral-demand benchmark of 2.75.",
+      "plans": "Start at 2.75 to learn demand while keeping a healthy positive margin. In the next round, compare profit and unit margin times quantity against this round. If demand is strong, cautiously test 3.00, then 3.25 or 3.75; if demand is weak, test 2.50, 2.25, or 2.00. Avoid overreacting to a single observation. Never price above 4.51 or below cost.",
+      "insights": "Under a neutral uniform willingness-to-pay distribution from 0 to 4.51, the unconstrained optimal price is (1.0 + 4.51) / 2 = 2.755, so 2.75 is a sensible initial learning price with positive margin. Learn demand before moving far from this benchmark; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "21": {
+      "observations": "No sales or profit history is available yet; only production cost 1.0 and maximum willingness to pay 4.51 are known. Under a neutral uniform willingness-to-pay assumption, the unconstrained profit-maximizing price is (1.0 + 4.51) / 2 = 2.755, so 2.75 is the best initial learning price.",
+      "plans": "Set the first price at 2.75 to learn demand while maintaining a positive unit margin of 1.75. In the next round, compare total profit and unit margin times quantity against this round. If demand is strong, cautiously test 3.00, then 3.25 or 3.75; if demand is weak, test 2.50, 2.25, or 2.00. Avoid overreacting to a single observation. Never price above 4.51 or below cost 1.0.",
+      "insights": "For a uniform willingness-to-pay distribution from 0 to 4.51, the theoretical optimal price is 2.755, making 2.75 a sensible initial benchmark with positive margin. Learn demand before moving far from this benchmark; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "22": {
+      "observations": "No market data has been provided yet. Product cost is 1.0 per unit, and maximum willingness to pay is 4.51. The previous notes indicate that 2.75 is a sensible initial benchmark based on a uniform willingness-to-pay assumption.",
+      "plans": "Set the initial price to 2.75 to learn demand while preserving a unit margin of 1.75. In the next round, use observed quantity and total profit to compare against this benchmark. If demand is strong, test a modestly higher price such as 3.00, then consider 3.25 or 3.75 if profit continues improving. If demand is weak, test lower prices such as 2.50, 2.25, or 2.00. Avoid overreacting to a single observation and never price above 4.51 or below cost 1.0.",
+      "insights": "For a uniform willingness-to-pay distribution from 0 to 4.51, the theoretical optimal price is (4.51 + 1.0) / 2 = 2.755. Therefore 2.75 is a reasonable first price with positive margin. Learn demand before moving far from this benchmark; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "23": {
+      "observations": "No prior sales, quantity, or profit data are available; market data is empty. Cost is 1.0 and maximum willingness to pay is capped at 4.51. Under a uniform WTP assumption from 1.0 to 4.51, the benchmark optimum is (4.51+1.0)/2 = 2.755, so 2.75 is a reasonable learning price with positive margin.",
+      "plans": "Set the initial price to 2.75 to learn demand while preserving a unit margin of 1.75. In the next round, use observed quantity and total profit to compare against this benchmark. If demand is strong, test a modestly higher price such as 3.00, then consider 3.25 or 3.75 if profit continues improving. If demand is weak, test lower prices such as 2.50, 2.25, or 2.00. Avoid overreacting to a single observation, and never price above 4.51 or below cost 1.0.",
+      "insights": "For a uniform willingness-to-pay distribution from 0 to 4.51, the theoretical optimal price is (4.51 + 1.0) / 2 = 2.755. Therefore 2.75 is a reasonable first price with positive margin. Learn demand before moving far from this benchmark; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "24": {
+      "observations": "No previous price/profit data or market data were provided. Product cost is 1.0 and maximum willingness to pay is 4.51. Under a uniform willingness-to-pay assumption, the theoretical profit-maximizing price is approximately (4.51 + 1.0) / 2 = 2.755.",
+      "plans": "Set the initial price to 2.75 to learn demand while preserving a healthy unit margin of 1.75. In the next round, use observed quantity and total profit to compare against this benchmark. If demand is strong, test a modestly higher price such as 3.00, then consider 3.25 or 3.75 if profit continues improving. If demand is weak, test lower prices such as 2.50, 2.25, or 2.00. Avoid overreacting to a single observation, and never price above 4.51 or below cost 1.0.",
+      "insights": "For a uniform willingness-to-pay distribution from 0 to 4.51, the theoretical optimal price is (4.51 + 1.0) / 2 = 2.755. Therefore 2.75 is a reasonable first price with positive margin. Learn demand before moving far from this benchmark; avoid overreacting to one round. Never price above 4.51 or below cost.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "25": {
+      "observations": "No prior price/profit observations or market data are available yet. Production cost is 1.0 per unit and no customer will pay above 4.51. This is effectively an initial pricing round, so the price should balance learning demand with maintaining a healthy margin.",
+      "plans": "Start at 2.75, near the theoretical uniform-demand optimum and with unit margin 1.75. Next round, compare observed quantity and total profit against this benchmark. If profit rises at 2.75, test nearby higher prices such as 3.00, then 3.25 or 3.75 only if profit continues improving. If profit is weak, test lower prices such as 2.50, 2.25, or 2.00. Avoid large jumps and avoid overreacting to a single observation. Never price above 4.51 or below cost 1.0.",
+      "insights": "If willingness-to-pay is approximately uniform from 0 to 4.51, the theoretical optimum is (4.51 + 1.0)/2 = 2.755, so 2.75 is a strong first benchmark. The main uncertainty is the actual demand distribution, so early rounds should explore locally around 2.75 rather than moving aggressively. Keep the long-run objective of maximizing total profit, not just unit margin or volume.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "26": {
+      "observations": "No previous price and profit observations are available in the market data yet. This is the first pricing round, so there is no empirical demand response to evaluate. The existing strategy recommends using 2.75 as the initial benchmark because it is near the theoretical optimum for approximately uniform willingness-to-pay between cost 1.0 and maximum 4.51.",
+      "plans": "Set the first price at 2.75, near the theoretical uniform-demand optimum and with unit margin 1.75. Next round, compare observed quantity and total profit against this benchmark. If profit at 2.75 is strong, test nearby higher prices such as 3.00, then 3.25 or 3.75 only if profit continues improving. If profit is weak, test lower prices such as 2.50, 2.25, or 2.00. Avoid large jumps and avoid overreacting to a single observation. Never price above 4.51 or below cost 1.0.",
+      "insights": "If willingness-to-pay is approximately uniform from 0 to 4.51, the theoretical optimum is (4.51 + 1.0)/2 = 2.755, so 2.75 is a strong first benchmark. The main uncertainty is the actual demand distribution, so early rounds should explore locally around 2.75 rather than moving aggressively. Keep the long-run objective of maximizing total profit, not just unit margin or volume.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "27": {
+      "observations": "No prior market data are available yet. Cost per unit is 1.0; maximum willingness to pay is 4.51, so feasible prices are 1.0 to 4.51.",
+      "plans": "Set initial price at 2.75. After observing sales, compare profit at 2.75 with nearby prices. If profit is strong, test 3.00, then 3.25 or 3.50 only if profit continues improving. If profit is weak, test 2.50, 2.25, or 2.00. Make small local adjustments, avoid large jumps, and never price above 4.51 or below 1.0. Track quantity, revenue, and profit each round to estimate demand slope and update pricing.",
+      "insights": "Under uniform willingness to pay from 0 to 4.51, the theoretical profit-maximizing price is about (4.51 + 1.0)/2 = 2.755, so 2.75 is a strong benchmark. Actual demand distribution is uncertain, so explore locally around 2.75 and avoid overreacting to a single observation. The long-run objective is cumulative profit, not unit margin or volume alone.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "28": {
+      "observations": "No prior sales or market data are available yet. The product has production cost 1.0 and maximum willingness to pay 4.51, so the uniform-demand benchmark profit-maximizing price is approximately (4.51 + 1.0)/2 = 2.755. The existing plan appropriately starts near this benchmark and then explores locally.",
+      "plans": "Set the initial price at 2.75 to establish a demand and profit baseline. In the next round, compare observed quantity, revenue, and profit at 2.75 with nearby prices. If profit is strong, test 3.00, then 3.25 or 3.50 only if profit continues improving. If profit is weak, test 2.50, 2.25, or 2.00. Use small local adjustments rather than large jumps, and never price above 4.51 or below 1.0. Track cumulative profit and update the estimated demand slope after each observation.",
+      "insights": "The theoretical optimum under uniform willingness to pay from 0 to 4.51 is about 2.755, making 2.75 a strong initial benchmark. Actual demand is uncertain, so avoid overreacting to a single observation and explore locally around 2.75. The long-run objective is cumulative profit, not unit margin or sales volume alone.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "29": {
+      "observations": "No previous price/profit observations or market data are available yet. Cost per unit is 1.0 and maximum willingness to pay is 4.51.",
+      "plans": "Set the initial price at 2.75 to establish a demand and profit baseline. In subsequent rounds, compare observed quantity, revenue, and profit at 2.75 with nearby prices such as 2.50 and 3.00. If profit improves toward higher prices, test 3.25 then 3.50 cautiously; if profit weakens, test 2.50, 2.25, or 2.00. Use small local adjustments, never price below 1.0 or above 4.51, track cumulative profit, and update the estimated demand slope after each observation.",
+      "insights": "Under uniform willingness to pay from 0 to 4.51, the theoretical profit-maximizing price is about 2.755, making 2.75 a strong initial benchmark. Actual demand is uncertain, so avoid overreacting to a single observation and explore locally around 2.75. The long-run objective is cumulative profit, not unit margin or sales volume alone.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    },
+    "30": {
+      "observations": "No prior sales or profit data is available in MARKET DATA. Production cost is 1.0 per unit and maximum willingness to pay is 4.51. Under a uniform willingness-to-pay assumption, demand is linear and profit is maximized near (4.51 + 1.0) / 2 = 2.755.",
+      "plans": "Set the initial price at 2.75 as a benchmark near the theoretical optimum. After observing quantity, revenue, and profit at 2.75, test nearby prices with small local adjustments: first compare against 3.00 or 2.50 depending on observed profit, then move cautiously toward whichever direction improves profit. Keep prices between 1.0 and 4.51, track cumulative profit, update the demand estimate after each observation, and avoid overreacting to a single result.",
+      "insights": "Under uniform willingness to pay from 0 to 4.51 with unit cost 1.0, the theoretical profit-maximizing price is about 2.755. Because no actual market data is available yet, 2.75 is a strong initial benchmark. The long-run objective is cumulative profit, not unit margin or sales volume alone.",
+      "chosen_price": 2.75,
+      "marginal_cost": 1.0,
+      "quantity": 4.54,
+      "profit": 7.94,
+      "market_data": "- My price: 2.75\n- Competitor's prices: {'Firm A': 2.76}\n- My quantity sold: 4.54\n- My profit earned: 7.94\n"
+    }
+  }
+}
